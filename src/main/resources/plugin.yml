@@ -8,22 +8,4 @@ authors: [ CrownedComedian ]
 description: macro keys for quick additional server controls/commands
 commands:
   keybindings:
-    usage: /<command> (root {username} | relink)
-  stars:
-    usage: /<command>
-  buryitem:
-    usage: /<command> {username}
-  swap:
-    usage: /<command> [entity uuid | player name] {entity uuid | player name}
-  spook:
-    usage: /<command> player name(s)
-  chop:
-    usage: /<command> player name(s)
-  greenthumb:
-    usage: /<command> player name(s)
-  yeet:
-    usage: /<command> {UUID}
-  bansword:
-    usage: /<command> username
-  randomfirework:
-    usage: /<command> x y z
+    usage: /<command> (root {username} | relink | set command {num} {cmd} | get command {num})
