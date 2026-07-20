@@ -6,7 +6,7 @@
 
     <groupId>cs.crownedcomedian</groupId>
     <artifactId>KeyBindings</artifactId>
-    <version>1.0.9</version>
+    <version>1.1.2</version>
     <packaging>jar</packaging>
 
     <name>KeyBindings</name>
